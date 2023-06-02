@@ -41,6 +41,11 @@ var clone = ent.Clone();
 ```
 
 ```csharp
+// Clone entity with hierarchy
+var clone = ent.Clone(true);
+```
+
+```csharp
 // Copy entity
 ent.CopyFrom(sourceEntity);
 ```
