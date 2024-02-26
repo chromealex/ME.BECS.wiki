@@ -1,6 +1,3 @@
-# Installation
-
-Here is how to get started with ME.BECS.
 > **Notice:** ME.BECS requires Unity 2023.1 or later.
 
 * Add csc.rsp file into your projects root folder (Assets), add corresponding defines:
@@ -28,15 +25,13 @@ In unity editor use the Unity Package Manager (top menu: Window > Package Manage
 * Open the add ![image12](https://github.com/chromealex/ME.BECS/assets/79633919/3aa5c52b-362f-4970-8e10-ba1f2b7483be) menu.
 * Choose Add package from git URL option.
 
-![image4](https://github.com/chromealex/ME.BECS/assets/79633919/e4b09b1d-c606-4117-be36-e4f96ceb61ac)
+<img width="223" alt="image2" src="https://github.com/chromealex/ME.BECS/assets/79633919/a15bd198-52ca-4c2d-aef2-8d82c330623b">
+
 * Paste git url into this line and click install.
 
 ![image11](https://github.com/chromealex/ME.BECS/assets/79633919/fbce0fdd-ed06-434f-bbdd-c130a7059307)
 
-### Install via UPM (using manifest.json) 
-Navigate to your project's manifest.json file, then add this package in dependencies block:
-
-### Install manually (using .unitypackage) 
+* For manual installation (using .unitypackage) 
 You can find the latest .unitypackage on the releases page, download it and then import into your project as any other .unitypackage
 
 
