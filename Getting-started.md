@@ -20,7 +20,7 @@
 "com.unity.mathematics": "1.2.6",
 "com.unity.profiling.core": "1.0.2",
 ```
-### Install via UPM
+* Install via UPM
 In unity editor use the Unity Package Manager (top menu: Window > Package Manager)
 * Open the add ![image12](https://github.com/chromealex/ME.BECS/assets/79633919/3aa5c52b-362f-4970-8e10-ba1f2b7483be) menu.
 * Choose Add package from git URL option.
