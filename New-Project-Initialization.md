@@ -51,7 +51,9 @@ So you can access them at any time by this inheritance.
 7. Select Logic world type in LogicInitializer prefab
 8. Add NetworkModule and ViewsModule to LogicInitializer
 9. Leave ViewsModule only on VisualInitializer prefab
-10. All is done
+10. Create LogicFeatureGraph and assign it into the field in LogicInitializer prefab. Use this graph for your logic systems.
+11. Use ProjectFeaturesGraph for your input and local visual systems.
+12. All is done
 
 # Singleplayer Project
 1. Use `Create/ME.BECS/Create Project` menu to create and initialize default project template
