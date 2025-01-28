@@ -47,6 +47,7 @@ Logic.parent = Logic
 Visual.parent = Logic
 ```
 So you can access them at any time by this inheritance.
+
 6. Create LogicInitializer prefab and place it on your scene
 7. Select Logic world type in LogicInitializer prefab
 8. Add NetworkModule and ViewsModule to LogicInitializer
