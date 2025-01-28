@@ -2,7 +2,7 @@
 1. Use `Create/ME.BECS/Create Project` menu to create and initialize default project template
 2. Rename `ProjectInitializer` to `VisualInitializer`
 3. Create `LogicInitializer` script and open it:
-```
+```csharp
 [DefaultExecutionOrder(-80)]
 public class LogicInitializer : ME.BECS.Network.NetworkWorldInitializer {
 
@@ -23,7 +23,7 @@ public class LogicInitializer : ME.BECS.Network.NetworkWorldInitializer {
 }
 ```
 4. Open `VisualInitializer` script:
-```
+```csharp
 [DefaultExecutionOrder(-100)]
 public class VisualInitializer : WorldInitializer {
 
