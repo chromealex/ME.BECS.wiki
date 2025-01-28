@@ -10,14 +10,13 @@
 -define:EXCEPTIONS_QUERY_BUILDER
 -define:EXCEPTIONS_INTERNAL
 -define:EXCEPTIONS
+-define:ENABLE_BECS_COLLECTIONS_CHECKS
 ```
 * Add required dependencies to your project:
 ```
-"com.unity.collections": "2.1.4",
-"com.unity.ui": "2.0.0",
-"com.unity.jobs": "0.70.0-preview.7",
-"com.unity.burst": "1.8.12",
-"com.unity.mathematics": "1.2.6",
+"com.unity.collections": "2.5.2",
+"com.unity.burst": "1.8.19",
+"com.unity.mathematics": "1.3.2",
 "com.unity.profiling.core": "1.0.2",
 ```
 * Install via UPM
