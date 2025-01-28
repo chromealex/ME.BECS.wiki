@@ -53,7 +53,7 @@ So you can access them at any time by this inheritance.
 9. Leave ViewsModule only on VisualInitializer prefab
 10. All is done
 
-# Single-player Project
+# Singleplayer Project
 1. Use `Create/ME.BECS/Create Project` menu to create and initialize default project template
 2. Select `ProjectInitializer` on the scene and leave `ViewsModule` only
 3. All is done
