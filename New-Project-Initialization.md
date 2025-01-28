@@ -42,8 +42,10 @@ public class VisualInitializer : WorldInitializer {
 }
 ```
 5. Now your worlds are connected like this:
+```
 Logic.parent = Logic
 Visual.parent = Logic
+```
 So you can access them at any time by this inheritance.
 6. Create LogicInitializer prefab and place it on your scene
 7. Select Logic world type in LogicInitializer prefab
