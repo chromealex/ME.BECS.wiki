@@ -3,7 +3,7 @@
 2. Rename `ProjectInitializer` to `VisualInitializer`
 3. Create `LogicInitializer` script and open it:
 ```csharp
-[DefaultExecutionOrder(-80)]
+[DefaultExecutionOrder(-100)]
 public class LogicInitializer : ME.BECS.Network.NetworkWorldInitializer {
 
     public static LogicInitializer instance;
@@ -24,7 +24,7 @@ public class LogicInitializer : ME.BECS.Network.NetworkWorldInitializer {
 ```
 4. Open `VisualInitializer` script:
 ```csharp
-[DefaultExecutionOrder(-100)]
+[DefaultExecutionOrder(-80)]
 public class VisualInitializer : WorldInitializer {
 
     public static VisualInitializer instance;
