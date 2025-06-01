@@ -1,4 +1,4 @@
-ME.BECS has systems injections which may be useful in jobs or systems:
+ME.BECS has systems injections which may be useful in jobs or systems.
 
 >[!IMPORTANT]
 > If field is not public, it may cost some performance on system initialization because of reflection.
