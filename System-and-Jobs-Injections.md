@@ -15,6 +15,10 @@ public struct MySystem : ISystem {
         public InjectSystem<OtherSystem> system1;
         // This field will be injected too even if it is a private
         private InjectSystem<OtherSystem> system2;
+        // Injected deltaTime in ms
+        [InjectDeltaTime] public uint deltaTimeMs;
+        // Injected deltaTime in seconds (tfloat may be float or sfloat)
+        [InjectDeltaTime] public tfloat deltaTime;
     }
 }
 ```
