@@ -1,7 +1,8 @@
 ME.BECS has systems injections which may be useful in jobs or systems.
 
 >[!IMPORTANT]
-> Only jobs in system methods will be affected by injections.
+> Only jobs in system methods will be affected by injections.<br>
+> `[InjectDeltaTime]` may appear only once per job.
 
 ```csharp
 public struct MySystem : ISystem {
