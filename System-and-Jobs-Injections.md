@@ -1,7 +1,7 @@
 ME.BECS has systems injections which may be useful in jobs or systems.
 
 >[!IMPORTANT]
-> Only jobs in methods will be affected by injections.
+> Only jobs in system methods will be affected by injections.
 
 ```csharp
 public struct MySystem : ISystem {
