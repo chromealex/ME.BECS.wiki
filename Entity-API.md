@@ -14,6 +14,11 @@ var ent = Ent.New(in systemContext);
 ```
 
 ```csharp
+// Create new entity in the system with default config and name
+var ent = Ent.New(entityConfig, systemContext, "EntityEditorName");
+```
+
+```csharp
 // Create new entity by world id
 var ent = Ent.New(worldId);
 ```
