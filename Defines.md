@@ -1,4 +1,4 @@
-### ENABLE_BECS_FLAT_QUIERIES
+### ENABLE_BECS_FLAT_QUERIES
 
 Turns off Archetypes and enables flat queries. Flat queries means that query will be performs from current data, so Batches.Apply will not have any effect. May be faster at most cases.
 
